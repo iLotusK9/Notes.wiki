@@ -1,4 +1,4 @@
-## Email word
+## 1. Email word
 * inspiration
 * According to
 
